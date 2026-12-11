@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DanielKey Ediciones · Edición de video</title>
+  <meta name="description" content="Edición de reels y anuncios con animaciones, motion graphics y publicidad en Meta. Trabajo a distancia, para cualquier país.">
+  <meta name="theme-color" content="#070708">
+  <meta property="og:title" content="DanielKey Ediciones">
+  <meta property="og:description" content="Edito videos que se sienten de cine.">
+  <meta property="og:image" content="img/hierro24.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css?v=12">
+</head>
+<body>
+  <div class="grano" aria-hidden="true"></div>
+
+  <!-- ===== Barra de arriba ===== -->
+  <header class="barra" id="barra">
+    <a href="#inicio" class="marca" aria-label="DanielKey Ediciones, inicio">
+      <span class="marca-dk glitch" data-text="DK">DK</span>
+      <span class="marca-nombre">DANIELKEY</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Secciones">
+      <a href="#videos" data-t="nav_videos">Videos</a>
+      <a href="#servicios" data-t="nav_servicios">Servicios</a>
+      <a href="#precios" data-t="nav_precios">Precios</a>
+      <a href="#proceso" data-t="nav_proceso">Cómo trabajo</a>
+      <a href="#sobre" data-t="nav_sobre">Sobre mí</a>
+      <a href="#contacto" class="menu-cta" data-t="nav_contacto">Contacto</a>
+    </nav>
+    <div class="barra-der">
+      <button class="idioma" id="idioma" type="button" aria-label="Cambiar idioma / Change language">
+        <span data-lang="es">ES</span><span class="sep">/</span><span data-lang="en">EN</span>
+      </button>
+      <button class="hamburguesa" id="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Inicio ===== -->
+    <section class="inicio" id="inicio">
+      <video class="inicio-fondo" id="fondo" muted loop playsinline autoplay preload="auto" aria-hidden="true"
+             data-vertical="videos/fondo_vertical.mp4" data-horizontal="videos/fondo_horizontal.mp4"></video>
+      <div class="inicio-velo" aria-hidden="true"></div>
+      <div class="visor" aria-hidden="true">
+        <span class="rec"><i></i>REC</span>
+        <span class="tc" id="tc">00:00:00:00</span>
+      </div>
+      <div class="visor-esquinas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="inicio-texto">
+        <p class="etiqueta" data-t="hero_etiqueta">Edición · Motion graphics · Meta Ads</p>
+        <h1 class="titulo">
+          <span class="glitch" data-text="DANIELKEY">DANIELKEY</span>
+          <span class="titulo-hueco">EDICIONES</span>
+        </h1>
+        <p class="frase" data-t="hero_frase">Edito videos que se sienten de cine.</p>
+        <div class="botones">
+          <a class="btn btn-rojo" href="#videos" data-t="hero_ver">Ver videos</a>
+          <a class="btn btn-linea" href="#contacto" data-t="hero_quiero">Quiero mi video</a>
+        </div>
+      </div>
+      <a class="bajar" href="#videos" aria-label="Bajar"><span></span></a>
+    </section>
+
+    <!-- ===== Cinta ===== -->
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-pista" id="cinta"></div>
+    </div>
+
+    <!-- ===== Videos ===== -->
+    <section class="seccion" id="videos">
+      <header class="sec-cabeza">
+        <span class="sec-num">01</span>
+        <h2 class="sec-titulo glitch-hover" data-t="videos_titulo">Videos</h2>
+        <p class="sec-sub" data-t="videos_sub">Anuncios y reels que edité de principio a fin: ritmo, textos, animación, color, música y sonido. Toca uno para verlo con sonido.</p>
+      </header>
+      <div class="grilla" id="grilla"></div>
+      <p class="nota" data-t="videos_nota">Las piezas marcadas como "Muestra" son marcas creadas para mostrar el estilo, hechas con tomas de banco con licencia.</p>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section class="seccion" id="servicios">
+      <header class="sec-cabeza">
+        <span class="sec-num">02</span>
+        <h2 class="sec-titulo glitch-hover" data-t="serv_titulo">Servicios</h2>
+      </header>
+      <div class="servicios">
+        <article class="serv">
+          <span class="serv-num">/01</span>
+          <h3 data-t="serv1_t">Edición con animaciones</h3>
+          <p data-t="serv1_p">Reels, TikToks y anuncios cortos. Cortes al ritmo de la música, subtítulos con estilo, textos que se mueven, color de cine y efectos de sonido.</p>
+        </article>
+        <article class="serv">
+          <span class="serv-num">/02</span>
+          <h3 data-t="serv2_t">Motion graphics</h3>
+          <p data-t="serv2_p">Celulares que se animan, datos que suben, líneas que se dibujan solas, logos en movimiento. Para vender sin que parezca anuncio.</p>
+        </article>
+        <article class="serv">
+          <span class="serv-num">/03</span>
+          <h3 data-t="serv4_t">Publicidad en Meta</h3>
+          <p data-t="serv4_p">Campañas en Instagram y Facebook con tus videos, para que te escriban por mensaje directo. Precio cerrado, sin sorpresas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Precios ===== -->
+    <section class="seccion" id="precios">
+      <header class="sec-cabeza">
+        <span class="sec-num">03</span>
+        <h2 class="sec-titulo glitch-hover" data-t="precios_titulo">Precios</h2>
+        <p class="sec-sub" data-t="precios_sub">En dólares. Se puede empezar con un solo reel.</p>
+        <p class="pago-wise">
+          <span class="pago-sello">WISE</span>
+          <span><b data-t="wise_t">El pago se hace por Wise.</b> <span data-t="wise_p">Pagas desde cualquier país con tu tarjeta o tu banco, en tu moneda. Te mando el enlace de pago cuando definimos tu pedido.</span></span>
+        </p>
+        <p class="pago-wise pago-cr">
+          <span class="pago-sello">SINPE</span>
+          <span><b data-t="cr_t">¿Estás en Costa Rica?</b> <span data-t="cr_p">También puedes pagar por SINPE Móvil o transferencia bancaria.</span></span>
+        </p>
+      </header>
+      <div class="precios">
+        <div class="tabla">
+          <h3 class="tabla-titulo" data-t="precios_reels">Reels editados</h3>
+          <ul id="lista-reels"></ul>
+          <p class="tabla-nota" data-t="precios_guion">Guion escrito por mí: +$5 por video.</p>
+        </div>
+        <div class="tabla tabla-roja">
+          <h3 class="tabla-titulo" data-t="precios_ads">Reels + campaña en Meta</h3>
+          <ul id="lista-ads"></ul>
+          <p class="tabla-nota" data-t="precios_ads_nota">Incluye los reels, la campaña armada y su seguimiento.</p>
+        </div>
+      </div>
+      <ul class="condiciones">
+        <li data-t="cond1">Pago completo antes de empezar: Wise, o SINPE Móvil y transferencia en Costa Rica.</li>
+        <li data-t="cond2">1 corrección por video.</li>
+        <li data-t="cond3">Todo a distancia: tú grabas con mi guía, yo edito.</li>
+        <li data-t="cond4">Sin reembolsos una vez empezado el trabajo.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Proceso ===== -->
+    <section class="seccion" id="proceso">
+      <header class="sec-cabeza">
+        <span class="sec-num">04</span>
+        <h2 class="sec-titulo glitch-hover" data-t="proc_titulo">Cómo trabajo</h2>
+      </header>
+      <ol class="pasos">
+        <li class="paso">
+          <span class="paso-tc">00:01</span>
+          <h3 data-t="paso1_t">Llenas el cuestionario</h3>
+          <p data-t="paso1_p">7 minutos. Me cuentas tu negocio, tus colores, el estilo que te gusta y lo que quieres lograr.</p>
+        </li>
+        <li class="paso">
+          <span class="paso-tc">00:02</span>
+          <h3 data-t="paso2_t">Te mando ideas y la guía de grabación</h3>
+          <p data-t="paso2_p">2 o 3 ideas para el inicio y el final, y una lista clara de qué grabar con tu celular.</p>
+        </li>
+        <li class="paso">
+          <span class="paso-tc">00:03</span>
+          <h3 data-t="paso3_t">Pagas y edito tu video</h3>
+          <p data-t="paso3_p">Ritmo, textos, animaciones, color, música y efectos. Tienes 1 corrección.</p>
+        </li>
+        <li class="paso">
+          <span class="paso-tc">00:04</span>
+          <h3 data-t="paso4_t">Te lo entrego listo para publicar</h3>
+          <p data-t="paso4_p">Por SwissTransfer, en calidad completa, con título, descripción y hashtags.</p>
+        </li>
+      </ol>
+      <div class="centro">
+        <a class="btn btn-rojo" data-link="cuestionario" target="_blank" rel="noopener" data-t="proc_btn">Llenar el cuestionario</a>
+      </div>
+    </section>
+
+    <!-- ===== Sobre mí ===== -->
+    <section class="seccion sobre" id="sobre">
+      <!-- claqueta de cine en lugar de foto -->
+      <div class="claqueta" aria-hidden="true">
+        <div class="claq-palo"><div class="claq-rayas"></div></div>
+        <div class="claq-cuerpo">
+          <div class="claq-fila claq-fila-3">
+            <span><small data-t="claq_prod">Producción</small>DANIELKEY</span>
+            <span><small data-t="claq_esc">Escena</small>05</span>
+            <span><small data-t="claq_toma">Toma</small>01</span>
+          </div>
+          <div class="claq-dk"><span class="glitch" data-text="DK">DK</span></div>
+          <div class="claq-fila claq-fila-2">
+            <span><small data-t="claq_dir">Dirige y edita</small>DANIEL KEY</span>
+            <span><small data-t="claq_fecha">Rol</small><b data-t="claq_rol">EDITOR</b></span>
+          </div>
+        </div>
+        <span class="claq-kanji">編集</span>
+      </div>
+
+      <div class="sobre-texto">
+        <header class="sec-cabeza">
+          <span class="sec-num">05</span>
+          <h2 class="sec-titulo glitch-hover" data-t="sobre_titulo">Sobre mí</h2>
+        </header>
+        <p class="sobre-entrada" data-t="sobre_p1">Soy Daniel: actor de teatro y de cine, guionista, he dirigido teatro y también soy fotógrafo.</p>
+        <p data-t="sobre_p2">Todo eso entra en cada edición. Pienso tu video como una escena: un inicio que atrapa, un ritmo que respira y un final que se queda. Tú me mandas tus tomas; yo las convierto en reels y anuncios con animación, sonido y color de cine, y si quieres, los ponemos a trabajar con Meta Ads.</p>
+        <p data-t="sobre_p3">Trabajo a distancia con gente de cualquier país, y me encanta conocer a quien está detrás de cada negocio.</p>
+
+        <dl class="creditos">
+          <div><dt data-t="cred1_t">Escenario</dt><dd data-t="cred1_d">Teatro · actuación de cine · dirección teatral</dd></div>
+          <div><dt data-t="cred2_t">Escritura</dt><dd data-t="cred2_d">Guion</dd></div>
+          <div><dt data-t="cred3_t">Lente</dt><dd data-t="cred3_d">Fotografía</dd></div>
+          <div><dt data-t="cred4_t">Publicidad</dt><dd data-t="cred4_d">Meta Ads</dd></div>
+          <div><dt data-t="cred5_t">Banda sonora</dt><dd data-t="cred5_d">Rock · metal · Michael Jackson · Lady Gaga</dd></div>
+          <div><dt data-t="cred6_t">Brújula</dt><dd data-t="cred6_d">Japón · Corea · China · Tailandia</dd></div>
+          <div><dt data-t="cred7_t">Estética</dt><dd data-t="cred7_d">Gótico · Harajuku · moda alternativa china</dd></div>
+          <div><dt data-t="cred8_t">Fuera de cámara</dt><dd data-t="cred8_d">Viajar · leer · escribir · hacer amigos</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="seccion contacto" id="contacto">
+      <p class="sec-num">06</p>
+      <h2 class="contacto-titulo">
+        <span data-t="cont_t1">¿HACEMOS</span>
+        <span class="glitch" data-t="cont_t2" data-text="TU VIDEO?">TU VIDEO?</span>
+      </h2>
+      <p class="sec-sub" data-t="cont_sub">Escríbeme o llena el cuestionario y en menos de 48 horas te mando ideas.</p>
+      <div class="botones">
+        <a class="btn btn-rojo" data-link="cuestionario" target="_blank" rel="noopener" data-t="cont_form">Llenar el cuestionario</a>
+        <a class="btn btn-linea" data-link="correo" data-t="cont_correo">Escríbeme por correo</a>
+        <a class="btn btn-linea" data-link="instagram" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="correo-texto" id="correo-texto"></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span>© <span id="anio">2026</span> DanielKey Ediciones</span>
+    <span class="pie-rec"><i></i><span data-t="pie">Hecho a mano, cuadro por cuadro.</span></span>
+  </footer>
+
+  <!-- ===== Reproductor ===== -->
+  <div class="visor-video" id="reproductor" role="dialog" aria-modal="true" aria-label="Video" hidden>
+    <button class="rv-cerrar" id="rv-cerrar" type="button" aria-label="Cerrar">×</button>
+    <button class="rv-flecha rv-ant" id="rv-ant" type="button" aria-label="Anterior">‹</button>
+    <figure class="rv-marco">
+      <video id="rv-video" controls playsinline preload="metadata"></video>
+      <figcaption id="rv-pie"></figcaption>
+    </figure>
+    <button class="rv-flecha rv-sig" id="rv-sig" type="button" aria-label="Siguiente">›</button>
+  </div>
+
+  <!-- ===== Opciones de correo (mailto solo funciona si hay app de correo instalada) ===== -->
+  <div class="correo-caja" id="correo-caja" role="dialog" aria-modal="true" aria-labelledby="correo-titulo" hidden>
+    <div class="cc-panel">
+      <button class="cc-cerrar" id="cc-cerrar" type="button" aria-label="Cerrar">×</button>
+      <p class="sec-num" id="correo-titulo" data-t="cc_titulo">Escríbeme</p>
+      <p class="cc-correo" id="cc-correo"></p>
+      <div class="cc-botones">
+        <a class="btn btn-rojo" id="cc-gmail" target="_blank" rel="noopener" data-t="cc_gmail">Abrir en Gmail</a>
+        <a class="btn btn-linea" id="cc-outlook" target="_blank" rel="noopener" data-t="cc_outlook">Abrir en Outlook</a>
+        <a class="btn btn-linea" id="cc-app" data-t="cc_app">Mi app de correo</a>
+        <button class="btn btn-linea" id="cc-copiar" type="button" data-t="cc_copiar">Copiar correo</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/datos.js?v=12"></script>
+  <script src="js/app.js?v=12"></script>
+</body>
+</html>
