@@ -259,6 +259,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .tarjeta-tu .tu-mas { font-family: var(--titulo); font-size: clamp(60px, 8vw, 110px); line-height: 1; color: var(--rojo); }
 .tarjeta-tu .tu-txt { font-family: var(--titulo); font-size: clamp(24px, 2.6vw, 36px); line-height: 1; text-transform: uppercase; }
 .tarjeta-tu .tu-sub { font-family: var(--mono); font-size: 12px; color: var(--gris); letter-spacing: .08em; }
+.tarjeta-tu-ancha { grid-column: 1 / -1; aspect-ratio: auto; min-height: 190px; flex-direction: row; gap: 28px; }
+.tarjeta-tu-ancha:hover { transform: translateY(-4px); }
+.tarjeta-tu-ancha .tu-sub { max-width: 22ch; text-align: left; }
 .tarjeta-tu:hover { background: radial-gradient(circle at 50% 35%, rgba(255,42,61,.4), transparent 65%), var(--negro2); }
 .tarjeta-info { position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 2; }
 .tarjeta-nombre { display: block; font-family: var(--titulo); font-weight: 400; font-size: clamp(24px, 2.6vw, 34px); line-height: 1; text-transform: uppercase; }
