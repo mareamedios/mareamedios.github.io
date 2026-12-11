@@ -111,7 +111,9 @@
     // última tarjeta: invitación (completa la grilla y lleva al contacto)
     var tu = document.createElement("a");
     tu.href = "#contacto";
-    tu.className = "tarjeta tarjeta-tu aparece" + (VIDEOS.length % 4 === 0 ? " tarjeta-tu-ancha" : "");
+    var resto = VIDEOS.length % 4;
+    tu.className = "tarjeta tarjeta-tu aparece" + (resto === 0 ? " tarjeta-tu-ancha" : (resto <= 2 ? " tarjeta-tu-resto" : ""));
+    if (resto && resto <= 2) tu.style.setProperty("--resto", String(4 - resto));
     tu.innerHTML = '<span class="tu-mas" aria-hidden="true">+</span><span class="tu-txt">' + t("tu_video") + '</span><span class="tu-sub">' + t("tu_video_sub") + "</span>";
     g.appendChild(tu);
     observar();
