@@ -7,6 +7,8 @@
 var ENLACES = {
   correo: "daanielkey@gmail.com",
   instagram: "https://www.instagram.com/daaniel_key/",
+  telefono: "+506 8680 8421",          // WhatsApp Business (agregado 2026-12-18)
+  whatsapp: "50686808421",
   cuestionario: "https://docs.google.com/forms/d/e/1FAIpQLSc3ROWXifrp7G2cVbpTJwM1fIvwa1xt_pqUDnqtWhsR0BaJ2w/viewform"
 };
 
@@ -19,9 +21,9 @@ var VIDEOS = [
   { id: "nacar", nombre: "Nácar", rubro: { es: "Salón de belleza", en: "Beauty salon" }, dur: "0:25", tipo: "muestra" }
 ];
 
-// Precios en dólares (de ESTUDIO_CREATIVO/PRECIOS.json, aprobados 2026-12-09)
-var PRECIOS_REELS = [[1, 25], [2, 49], [3, 72], [5, 118], [10, 230], [20, 450], [30, 660]];
-var PRECIOS_ADS = [[5, 650], [10, 1000], [20, 1600], [30, 2200]];
+// Precios: [cantidad, dólares, colones] (colones a ₡480 por dólar, redondeado a ₡500; elegidos por el usuario el 2026-12-18)
+var PRECIOS_REELS = [[1, 25, 12000], [2, 49, 23500], [3, 72, 34500], [5, 118, 56500], [10, 230, 110500], [20, 450, 216000], [30, 660, 317000]];
+var PRECIOS_ADS = [[5, 650, 312000], [10, 1000, 480000], [20, 1600, 768000], [30, 2200, 1056000]];
 
 var CINTA = {
   es: ["EDICIÓN", "MOTION GRAPHICS", "REELS", "ANUNCIOS", "META ADS", "CUADRO POR CUADRO"],
@@ -47,9 +49,9 @@ var TEXTOS = {
     serv2_p: "Celulares que se animan, datos que suben, líneas que se dibujan solas, logos en movimiento. Para vender sin que parezca anuncio.",
     serv4_t: "Publicidad en Meta",
     serv4_p: "Campañas en Instagram y Facebook con tus videos, para que te escriban por mensaje directo. Precio cerrado, sin sorpresas.",
-    precios_titulo: "Precios", precios_sub: "En dólares. Se puede empezar con un solo reel.",
+    precios_titulo: "Precios", precios_sub: "En dólares y colones. Se puede empezar con un solo reel.",
     precios_reels: "Reels editados", precios_ads: "Reels + campaña en Meta",
-    precios_guion: "Guion escrito por mí: +$5 por video.",
+    precios_guion: "Guion escrito por mí: +$5 / +₡2.500 por video.",
     precios_ads_nota: "Incluye los reels, la campaña armada y su seguimiento.",
     reel_1: "1 reel", reel_n: "{n} reels", por_video: "${p} c/u",
     cond1: "Pago completo antes de empezar: Wise, o SINPE Móvil y transferencia en Costa Rica.", cond2: "1 corrección por video.",
@@ -81,7 +83,7 @@ var TEXTOS = {
     cred8_t: "Fuera de cámara", cred8_d: "Viajar · leer · escribir · hacer amigos",
     cont_t1: "¿HACEMOS", cont_t2: "TU VIDEO?",
     cont_sub: "Escríbeme o llena el cuestionario y en menos de 48 horas te mando ideas.",
-    cont_form: "Llenar el cuestionario", cont_correo: "Escríbeme por correo",
+    cont_form: "Llenar el cuestionario", cont_correo: "Escríbeme por correo", cont_whatsapp: "Escríbeme por WhatsApp",
     pie: "Hecho a mano, cuadro por cuadro.",
     cc_titulo: "Escríbeme", cc_gmail: "Abrir en Gmail", cc_outlook: "Abrir en Outlook", cc_app: "Mi app de correo",
     cc_copiar: "Copiar correo", cc_copiado: "¡Copiado!", cc_asunto: "Quiero mi video",
@@ -105,9 +107,9 @@ var TEXTOS = {
     serv2_p: "Animated phones, counting numbers, lines that draw themselves, logos in motion. Sell without looking like an ad.",
     serv4_t: "Meta ads",
     serv4_p: "Instagram and Facebook campaigns with your videos, built to bring you direct messages. Fixed price, no surprises.",
-    precios_titulo: "Pricing", precios_sub: "In US dollars. You can start with a single reel.",
+    precios_titulo: "Pricing", precios_sub: "In US dollars and Costa Rican colones. You can start with a single reel.",
     precios_reels: "Edited reels", precios_ads: "Reels + Meta campaign",
-    precios_guion: "Script written by me: +$5 per video.",
+    precios_guion: "Script written by me: +$5 / +₡2,500 per video.",
     precios_ads_nota: "Includes the reels, the campaign setup and its follow-up.",
     reel_1: "1 reel", reel_n: "{n} reels", por_video: "${p} each",
     cond1: "Full payment before starting: Wise, or SINPE Móvil and bank transfer in Costa Rica.", cond2: "1 round of changes per video.",
@@ -139,7 +141,7 @@ var TEXTOS = {
     cred8_t: "Off camera", cred8_d: "Travel · reading · writing · making friends",
     cont_t1: "SHALL WE MAKE", cont_t2: "YOUR VIDEO?",
     cont_sub: "Email me or fill out the questionnaire and I'll send you ideas within 48 hours.",
-    cont_form: "Fill out the questionnaire", cont_correo: "Email me",
+    cont_form: "Fill out the questionnaire", cont_correo: "Email me", cont_whatsapp: "Message me on WhatsApp",
     pie: "Handmade, frame by frame.",
     cc_titulo: "Email me", cc_gmail: "Open in Gmail", cc_outlook: "Open in Outlook", cc_app: "My email app",
     cc_copiar: "Copy email", cc_copiado: "Copied!", cc_asunto: "I want my video",

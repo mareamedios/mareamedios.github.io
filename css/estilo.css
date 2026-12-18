@@ -305,6 +305,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .tabla li .cant { font-weight: 500; }
 .tabla li .puntos { flex: 1; }
 .tabla li .precio { font-family: var(--titulo); font-size: 28px; letter-spacing: .02em; }
+.tabla li .precio { text-align: right; }
+.tabla li .crc { display: block; font-family: var(--mono); font-size: 13px; letter-spacing: .04em; color: var(--gris); }
 .tabla li .por { font-family: var(--mono); font-size: 11px; color: var(--gris); min-width: 7.5em; text-align: right; }
 .tabla-nota { color: var(--gris); font-size: 14px; margin-top: 16px; }
 .condiciones { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 26px; }
@@ -400,6 +402,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .contacto .botones { justify-content: center; }
 .correo-texto { font-family: var(--mono); font-size: 14px; color: var(--gris); margin-top: 18px; }
 .correo-texto a { color: var(--blanco); border-bottom: 1px solid var(--rojo); }
+#telefono-texto { margin-top: 8px; }
 [data-link][hidden] { display: none !important; }
 
 /* ---------- pie ---------- */

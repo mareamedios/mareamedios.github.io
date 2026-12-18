@@ -75,6 +75,10 @@
   });
   $("#correo-texto").innerHTML = '<a href="mailto:' + ENLACES.correo + '">' + ENLACES.correo + "</a>";
   $("#correo-texto a").addEventListener("click", abrirCaja);
+  $$('[data-link="whatsapp"]').forEach(function (a) {
+    if (ENLACES.whatsapp) a.href = "https://wa.me/" + ENLACES.whatsapp; else a.hidden = true;
+  });
+  if (ENLACES.telefono) $("#telefono-texto").innerHTML = 'WhatsApp · <a href="https://wa.me/' + ENLACES.whatsapp + '" target="_blank" rel="noopener">' + ENLACES.telefono + "</a>";
   $("#anio").textContent = new Date().getFullYear();
 
   /* ---------- cinta ---------- */
@@ -120,14 +124,15 @@
   }
 
   /* ---------- precios ---------- */
+  function crc(n) { return "₡" + n.toLocaleString("en-US").replace(/,/g, lang === "es" ? "." : ","); }
   function pintarPrecios() {
     $("#lista-reels").innerHTML = PRECIOS_REELS.map(function (p) {
       var cant = p[0] === 1 ? t("reel_1") : t("reel_n").replace("{n}", p[0]);
       var cu = p[0] > 1 ? t("por_video").replace("{p}", (p[1] / p[0]).toFixed(p[1] % p[0] ? 2 : 0)) : "";
-      return '<li><span class="cant">' + cant + '</span><span class="puntos"></span><span class="por">' + cu + '</span><span class="precio">$' + p[1].toLocaleString("en-US") + "</span></li>";
+      return '<li><span class="cant">' + cant + '</span><span class="puntos"></span><span class="por">' + cu + '</span><span class="precio">$' + p[1].toLocaleString("en-US") + '<span class="crc">' + crc(p[2]) + "</span></span></li>";
     }).join("");
     $("#lista-ads").innerHTML = PRECIOS_ADS.map(function (p) {
-      return '<li><span class="cant">' + t("reel_n").replace("{n}", p[0]) + ' + Meta Ads</span><span class="puntos"></span><span class="precio">$' + p[1].toLocaleString("en-US") + "</span></li>";
+      return '<li><span class="cant">' + t("reel_n").replace("{n}", p[0]) + ' + Meta Ads</span><span class="puntos"></span><span class="precio">$' + p[1].toLocaleString("en-US") + '<span class="crc">' + crc(p[2]) + "</span></span></li>";
     }).join("");
   }
 
