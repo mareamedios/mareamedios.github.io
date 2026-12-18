@@ -14,6 +14,7 @@ var ENLACES = {
 
 // tipo: "muestra" (marca creada para mostrar el estilo) o "cliente" (trabajo real, solo con permiso escrito del cliente)
 var VIDEOS = [
+  { id: "brujula", nombre: "Brújula Viajes", rubro: { es: "Agencia de viajes", en: "Travel agency" }, dur: "0:40", tipo: "muestra" },
   { id: "dulcehora", nombre: "Dulce Hora", rubro: { es: "Cafetería y repostería", en: "Café & bakery" }, dur: "0:20", tipo: "muestra" },
   { id: "kailo", nombre: "Kailo", rubro: { es: "Agencia de viajes", en: "Travel agency" }, dur: "0:25", tipo: "muestra" },
   { id: "hierro24", nombre: "Hierro 24", rubro: { es: "Gimnasio", en: "Gym" }, dur: "0:25", tipo: "muestra" },
