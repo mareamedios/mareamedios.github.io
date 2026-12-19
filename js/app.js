@@ -1,4 +1,4 @@
-/* DanielKey Ediciones · funcionamiento de la página */
+/* Marea Medios · funcionamiento de la página */
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); };

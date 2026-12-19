@@ -5,7 +5,7 @@
    ========================================================= */
 
 var ENLACES = {
-  correo: "daanielkey@gmail.com",
+  correo: "mareamedios.studio@gmail.com",
   instagram: "https://www.instagram.com/daaniel_key/",
   telefono: "+506 8680 8421",          // WhatsApp Business (agregado 2026-12-18)
   whatsapp: "50686808421",
