@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilo.css?v=20">
+  <link rel="stylesheet" href="css/estilo.css?v=21">
 </head>
 <body>
   <div class="grano" aria-hidden="true"></div>
@@ -137,11 +137,33 @@
           <p class="tabla-nota" data-t="precios_ads_nota">Incluye los reels, la campaña armada y su seguimiento.</p>
         </div>
       </div>
+      <div class="extras">
+        <div class="extra extra-roja">
+          <span class="extra-sello" data-t="ext_plan_badge">Más pedido</span>
+          <h3 class="tabla-titulo" data-t="ext_plan_t">Plan mensual</h3>
+          <p data-t="ext_plan_p">8 reels al mes, entregados cada semana, con guion, subtítulos y 2 rondas de cambios.</p>
+          <p class="extra-precio" data-t="ext_plan_precio">$180 / ₡86.500</p>
+          <p class="tabla-nota" data-t="ext_plan_nota">Al mes. Sin contrato largo: lo renuevas mes a mes.</p>
+        </div>
+        <div class="extra">
+          <h3 class="tabla-titulo" data-t="ext_prueba_t">Reel de prueba</h3>
+          <p data-t="ext_prueba_p">¿Primera vez? Tu primer reel a $15 (₡7.000), para que veas cómo trabajo antes de un paquete.</p>
+          <p class="extra-precio" data-t="ext_prueba_precio">$15 / ₡7.000</p>
+          <p class="tabla-nota" data-t="ext_prueba_nota">Uno por negocio.</p>
+        </div>
+        <div class="extra">
+          <h3 class="tabla-titulo" data-t="ext_plazo_t">Plazo de entrega</h3>
+          <p data-t="ext_plazo_p">Tu reel listo en 3 a 5 días hábiles, desde que tengo tus clips y el pago. En paquetes te entrego por tandas, según un calendario que acordamos.</p>
+          <p class="extra-precio" data-t="ext_plazo_precio">Urgente en 48 horas</p>
+          <p class="tabla-nota" data-t="ext_plazo_nota">+$10 (₡5.000) por reel.</p>
+        </div>
+      </div>
       <ul class="condiciones">
         <li data-t="cond1">Pago completo antes de empezar: Wise, o SINPE Móvil y transferencia en Costa Rica.</li>
         <li data-t="cond2">2 rondas de cambios por video (3 en paquetes de 10 o más y con Meta Ads). Ronda extra: $5 / ₡2.500. Una ronda es una sola lista con todos los cambios.</li>
         <li data-t="cond3">Todo a distancia: tú grabas con mi guía, yo edito.</li>
         <li data-t="cond4">Sin reembolsos una vez empezado el trabajo.</li>
+        <li data-t="cond5">El video final es tuyo. Uso música con licencia apta para anuncios. Si prefieres que no muestre tu video en mi portafolio, solo dime.</li>
       </ul>
     </section>
 
@@ -178,6 +200,40 @@
       </div>
     </section>
 
+    <!-- ===== Preguntas frecuentes (2026-12-18) ===== -->
+    <section class="seccion" id="preguntas">
+      <header class="sec-cabeza">
+        <span class="sec-num">05</span>
+        <h2 class="sec-titulo glitch-hover" data-t="faq_titulo">Preguntas frecuentes</h2>
+      </header>
+      <div class="faq">
+        <details class="faq-item">
+          <summary data-t="faq1_q">¿Puedo grabar con mi celular?</summary>
+          <p data-t="faq1_a">Sí. Graba en vertical, con buena luz y en la mejor calidad de tu cámara. Antes de grabar te mando una guía corta.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-t="faq2_q">¿Cómo te mando mis videos?</summary>
+          <p data-t="faq2_a">Por una carpeta de Google Drive que te comparto, o por WeTransfer o SwissTransfer. Por WhatsApp no, porque baja la calidad.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-t="faq3_q">¿Cómo recibo el video final?</summary>
+          <p data-t="faq3_a">Por Drive o SwissTransfer en calidad completa, y por WhatsApp una versión para que lo veas rápido.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-t="faq4_q">¿La música tiene licencia?</summary>
+          <p data-t="faq4_a">Sí, uso música con licencia o libre de derechos, apta para redes y anuncios.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-t="faq5_q">¿El video es mío?</summary>
+          <p data-t="faq5_a">Sí, el video final es tuyo y lo usas donde quieras.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-t="faq6_q">¿Y si algo no me gusta?</summary>
+          <p data-t="faq6_a">Tienes 2 rondas de cambios por video (3 en paquetes de 10 o más y con Meta Ads).</p>
+        </details>
+      </div>
+    </section>
+
     <!-- ===== Sobre mí ===== -->
     <section class="seccion sobre" id="sobre">
       <!-- claqueta de cine en lugar de foto -->
@@ -200,7 +256,7 @@
 
       <div class="sobre-texto">
         <header class="sec-cabeza">
-          <span class="sec-num">05</span>
+          <span class="sec-num">06</span>
           <h2 class="sec-titulo glitch-hover" data-t="sobre_titulo">Sobre mí</h2>
         </header>
         <p class="sobre-entrada" data-t="sobre_p1">Soy Daniel: actor de teatro y de cine, guionista, he dirigido teatro y también soy fotógrafo.</p>
@@ -222,7 +278,7 @@
 
     <!-- ===== Contacto ===== -->
     <section class="seccion contacto" id="contacto">
-      <p class="sec-num">06</p>
+      <p class="sec-num">07</p>
       <h2 class="contacto-titulo">
         <span data-t="cont_t1">¿HACEMOS</span>
         <span class="glitch" data-t="cont_t2" data-text="TU VIDEO?">TU VIDEO?</span>
@@ -270,7 +326,7 @@
     </div>
   </div>
 
-  <script src="js/datos.js?v=20"></script>
-  <script src="js/app.js?v=20"></script>
+  <script src="js/datos.js?v=21"></script>
+  <script src="js/app.js?v=21"></script>
 </body>
 </html>

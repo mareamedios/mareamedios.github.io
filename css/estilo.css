@@ -505,6 +505,29 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .rv-ant { left: 0; } .rv-sig { right: 0; }
 }
 
+/* ---------- extras de precios: plan mensual, reel de prueba, plazo (2026-12-18) ---------- */
+.extras { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 2.4vw, 28px); margin-top: clamp(14px, 2.4vw, 28px); }
+.extra { position: relative; background: var(--negro2); border: 1px solid #23232a; padding: clamp(22px, 3vw, 32px); display: flex; flex-direction: column; gap: 10px; }
+.extra p { color: #d9d7d2; font-size: 15px; }
+.extra .tabla-titulo { margin-bottom: 4px; }
+.extra-roja { border-color: var(--rojo); box-shadow: 0 0 0 1px var(--rojo) inset, 0 30px 80px -40px rgba(255,42,61,.45); }
+.extra-sello { position: absolute; top: -12px; right: 18px; background: var(--rojo); color: var(--blanco); font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; }
+.extra .extra-precio { font-family: var(--titulo); font-size: 26px; white-space: nowrap; letter-spacing: .02em; color: var(--blanco); margin-top: auto; }
+.extra .tabla-nota { margin-top: 0; }
+.condiciones { grid-template-columns: repeat(3, 1fr); }
+
+/* ---------- preguntas frecuentes ---------- */
+.faq { max-width: 860px; border-top: 1px solid #23232a; }
+.faq-item { border-bottom: 1px solid #23232a; }
+.faq-item summary { list-style: none; cursor: pointer; padding: 20px 44px 20px 0; position: relative; font-size: 19px; font-weight: 500; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-family: var(--mono); font-size: 22px; color: var(--rojo); transition: transform .2s; }
+.faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-item summary:hover { color: var(--agua); }
+.faq-item p { color: var(--gris); padding: 0 44px 22px 0; max-width: 64ch; }
+@media (max-width: 980px) { .extras { grid-template-columns: 1fr; } .condiciones { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .condiciones { grid-template-columns: 1fr; } .faq-item summary { font-size: 17px; } }
+
 /* ---------- menos movimiento ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
