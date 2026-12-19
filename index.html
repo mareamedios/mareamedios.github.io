@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilo.css?v=22">
+  <link rel="stylesheet" href="css/estilo.css?v=23">
 </head>
 <body>
   <div class="grano" aria-hidden="true"></div>
@@ -129,7 +129,7 @@
         <div class="tabla">
           <h3 class="tabla-titulo" data-t="precios_reels">Reels editados</h3>
           <ul id="lista-reels"></ul>
-          <p class="tabla-nota" data-t="precios_guion">Guion escrito por mí: +$5 / +₡2.500 por video.</p>
+          <p class="tabla-nota" data-t="precios_guion">¿Necesitas guion? Más abajo: voz narrada incluida y guion profesional a $7 / ₡3.000.</p>
         </div>
         <div class="tabla tabla-roja">
           <h3 class="tabla-titulo" data-t="precios_ads">Reels + campaña en Meta</h3>
@@ -158,10 +158,29 @@
           <p class="tabla-nota" data-t="ext_plazo_nota">+$10 (₡5.000) por reel.</p>
         </div>
       </div>
+      <div class="guion" id="guion">
+        <h3 class="guion-titulo" data-t="guion_titulo">¿Necesitas guion?</h3>
+        <div class="extras extras-2">
+          <div class="extra">
+            <h3 class="tabla-titulo" data-t="guion_inc_t">Incluido en todos los reels</h3>
+            <p data-t="guion_inc_p1">Si quieres voz narrada de fondo, va incluida: me mandas la información y yo armo la narración con una voz profesional hecha con IA.</p>
+            <p data-t="guion_inc_p2">¿Ya tienes tu guion o ya grabaste? Me mandas tus tomas y junto todas las piezas.</p>
+            <p class="extra-precio" data-t="guion_inc_precio">Sin costo extra</p>
+            <p class="tabla-nota" data-t="guion_inc_nota">Todo esto va dentro del precio del reel.</p>
+          </div>
+          <div class="extra extra-roja">
+            <h3 class="tabla-titulo" data-t="guion_pro_t">Guion profesional</h3>
+            <p data-t="guion_pro_p1">¿Vas a salir en tu video y no sabes qué grabar ni qué decir? Eres creador de contenido, vas a grabar tu viaje o presentar tu negocio, y no tienes guion.</p>
+            <p data-t="guion_pro_p2">Investigo tu nicho y lo que tu video necesita para funcionar al máximo, y te mando una guía en PDF con el guion, el gancho del inicio y la lista de tomas. Lo puedes pedir con la edición o solo.</p>
+            <p class="extra-precio" data-t="guion_pro_precio">$7 / ₡3.000</p>
+            <p class="tabla-nota" data-t="guion_pro_nota">No prometo resultados, porque eso depende del algoritmo, pero tu video va a sonar y verse lo más profesional posible.</p>
+          </div>
+        </div>
+      </div>
       <ul class="condiciones">
         <li data-t="cond1">Pago completo antes de empezar: Wise, o SINPE Móvil y transferencia en Costa Rica.</li>
         <li data-t="cond2">2 rondas de cambios por video (3 en paquetes de 10 o más y con Meta Ads). Ronda extra: $5 / ₡2.500. Una ronda es una sola lista con todos los cambios.</li>
-        <li data-t="cond3">Todo a distancia: tú grabas con mi guía, yo edito.</li>
+        <li data-t="cond3">Todo a distancia: tú me mandas tus videos, yo edito.</li>
         <li data-t="cond4">Sin reembolsos una vez empezado el trabajo.</li>
         <li data-t="cond5">El video final es tuyo. Uso música con licencia apta para anuncios. Si prefieres que no muestre tu video en mi portafolio, solo dime.</li>
       </ul>
@@ -177,12 +196,12 @@
         <li class="paso">
           <span class="paso-tc">00:01</span>
           <h3 data-t="paso1_t">Llenas el cuestionario</h3>
-          <p data-t="paso1_p">7 minutos. Me cuentas tu negocio, tus colores, el estilo que te gusta y lo que quieres lograr.</p>
+          <p data-t="paso1_p">Unos 7 minutos. Me cuentas de tu negocio, cuántos reels quieres, tus colores, el estilo, la música y los videos que te gustan, y qué quieres lograr. Así sé exactamente lo que buscas y el video queda como lo quieres.</p>
         </li>
         <li class="paso">
           <span class="paso-tc">00:02</span>
-          <h3 data-t="paso2_t">Te mando ideas y la guía de grabación</h3>
-          <p data-t="paso2_p">2 o 3 ideas para el inicio y el final, y una lista clara de qué grabar con tu celular.</p>
+          <h3 data-t="paso2_t">Me mandas tus videos</h3>
+          <p data-t="paso2_p">Tus tomas en vertical, por Google Drive, WeTransfer o SwissTransfer. Si ya tienes guion o una estructura, me la mandas también.</p>
         </li>
         <li class="paso">
           <span class="paso-tc">00:03</span>
@@ -209,7 +228,11 @@
       <div class="faq">
         <details class="faq-item">
           <summary data-t="faq1_q">¿Puedo grabar con mi celular?</summary>
-          <p data-t="faq1_a">Sí. Graba en vertical, con buena luz y en la mejor calidad de tu cámara. Antes de grabar te mando una guía corta.</p>
+          <p data-t="faq1_a">Sí. Graba en vertical, con buena luz y en la mejor calidad de tu cámara.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-t="faq8_q">¿Y si ya grabé mis videos?</summary>
+          <p data-t="faq8_a">Perfecto. Me mandas tus clips con una nota corta de lo que quieres, y tu guion o estructura si ya la tienes. No tiene costo extra.</p>
         </details>
         <details class="faq-item">
           <summary data-t="faq2_q">¿Cómo te mando mis videos?</summary>
@@ -287,7 +310,7 @@
         <span data-t="cont_t1">¿HACEMOS</span>
         <span class="glitch" data-t="cont_t2" data-text="TU VIDEO?">TU VIDEO?</span>
       </h2>
-      <p class="sec-sub" data-t="cont_sub">Escríbeme o llena el cuestionario y en menos de 48 horas te mando ideas.</p>
+      <p class="sec-sub" data-t="cont_sub">Escríbeme o llena el cuestionario y en menos de 48 horas te respondo.</p>
       <div class="botones">
         <a class="btn btn-rojo" data-link="cuestionario" target="_blank" rel="noopener" data-t="cont_form">Llenar el cuestionario</a>
         <a class="btn btn-linea" data-link="whatsapp" target="_blank" rel="noopener" data-t="cont_whatsapp">Escríbeme por WhatsApp</a>
@@ -330,7 +353,7 @@
     </div>
   </div>
 
-  <script src="js/datos.js?v=22"></script>
-  <script src="js/app.js?v=22"></script>
+  <script src="js/datos.js?v=23"></script>
+  <script src="js/app.js?v=23"></script>
 </body>
 </html>
