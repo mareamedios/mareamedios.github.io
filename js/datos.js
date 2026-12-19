@@ -14,6 +14,7 @@ var ENLACES = {
 
 // tipo: "muestra" (marca creada para mostrar el estilo) o "cliente" (trabajo real, solo con permiso escrito del cliente)
 var VIDEOS = [
+  { id: "nami", nombre: "NAMI", rubro: { es: "Bebida · Animación 2D", en: "Drink · 2D animation" }, dur: "0:15", tipo: "muestra" },
   { id: "brujula", nombre: "Brújula Viajes", rubro: { es: "Agencia de viajes", en: "Travel agency" }, dur: "0:40", tipo: "muestra" },
   { id: "dulcehora", nombre: "Dulce Hora", rubro: { es: "Cafetería y repostería", en: "Café & bakery" }, dur: "0:20", tipo: "muestra" },
   { id: "kailo", nombre: "Kailo", rubro: { es: "Agencia de viajes", en: "Travel agency" }, dur: "0:25", tipo: "muestra" },
@@ -40,7 +41,7 @@ var TEXTOS = {
     hero_ver: "Ver videos", hero_quiero: "Quiero mi video",
     videos_titulo: "Videos",
     videos_sub: "Anuncios y reels que edité de principio a fin: ritmo, textos, animación, color, música y sonido. Toca uno para verlo con sonido.",
-    videos_nota: "Las piezas marcadas como \"Muestra\" son marcas creadas para mostrar el estilo, hechas con tomas de banco con licencia.",
+    videos_nota: "Las piezas marcadas como \"Muestra\" son marcas creadas para mostrar el estilo, hechas con tomas de banco con licencia o animadas desde cero.",
     muestra: "Muestra", cliente: "Cliente",
     tu_video: "Tu video aquí", tu_video_sub: "El próximo puede ser el tuyo",
     serv_titulo: "Servicios",
@@ -142,7 +143,7 @@ var TEXTOS = {
     hero_ver: "See the work", hero_quiero: "I want my video",
     videos_titulo: "Work",
     videos_sub: "Ads and reels I edited from start to finish: pacing, text, animation, color, music and sound. Tap one to watch it with sound.",
-    videos_nota: "Pieces tagged \"Sample\" are brands created to show the style, made with licensed stock footage.",
+    videos_nota: "Pieces tagged \"Sample\" are brands created to show the style, made with licensed stock footage or animated from scratch.",
     muestra: "Sample", cliente: "Client",
     tu_video: "Your video here", tu_video_sub: "The next one could be yours",
     serv_titulo: "Services",
