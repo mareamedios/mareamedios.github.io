@@ -284,7 +284,7 @@ footer{border-top:1px solid var(--line);padding:20px max(5vw,18px);display:flex;
    <div class="ty" id="lbty"></div>
    <p class="d" id="lbd"></p>
    <dl class="cred">
-    <dt>Marca</dt><dd>Muestra, marca inventada</dd>
+    <dt>Marca</dt><dd id="lbm">Muestra, marca inventada</dd>
     <dt>Formato</dt><dd id="lbf"></dd>
     <dt>Edición</dt><dd>Daniel · Marea Medios</dd>
     <dt>Hice</dt><dd>Ritmo, texto, animación, color, música y sonido</dd>
@@ -413,6 +413,7 @@ footer{border-top:1px solid var(--line);padding:20px max(5vw,18px);display:flex;
 <script>
 {
 const S=[
+ {f:"drake",m:"Cliente real · Entre Montañas Costa Rica",n:"Entre Montañas · Drake Mágico",t:"Turismo de aventura · Cliente real",g:"viajes",d:"0:37",r:"Guion · Voz · Edición · Motion · Sonido",x:"Anuncio para Entre Montañas Costa Rica: una caminata por la Península de Osa contada al ritmo del rock, con mapa animado de la ruta, palabras en las cajas de color de la marca, lo que incluye el viaje con íconos y el logo armándose al final."},
  {f:"cuadrilla",n:"La Cuadrilla",t:"Barbería · Real + animación 2D",g:"belleza animacion",d:"0:16",r:"Animación 2D · Edición · Sonido",x:"Un corte real con una cuadrilla de obreritos animados que trabajan sobre un plano, como si construyeran el corte."},
  {f:"ojeras",n:"Ojeras",t:"Cafetería · Animación 2D",g:"comida animacion",d:"0:16",r:"Animación 2D · Sonido",x:"Un mapache con ojeras, una lluvia de granos de café y un \u00a1Despierta! que se mueve al ritmo."},
  {f:"nami",n:"NAMI",t:"Bebida · Animación 2D",g:"comida animacion",d:"0:15",r:"Animación 2D · Sonido",x:"Una lata de mango y limón con un pingüino surfista, olas de colores, hielo y un \u00a1Tsss! al abrirla."},
@@ -434,7 +435,7 @@ const row=words.map(w=>`<span>${w}</span><i>●</i>`).join("");
 document.getElementById("tk").innerHTML=row+row+row;
 
 const work=document.getElementById("work");
-work.innerHTML=S.map((s,i)=>`<button type="button" class="tile" data-i="${i}" data-g="${s.g}" aria-label="Ver ${s.n} con sonido"><div class="vid">${loop(s.f)}<span class="num">0${i+1} · ${s.d}</span><span class="play" aria-hidden="true"></span></div><div class="info"><h3>${s.n}</h3><span class="ty">${s.t}</span></div><div class="roles">${s.r||"Edición · Motion · Color · Sonido"}</div></button>`).join("");
+work.innerHTML=S.map((s,i)=>`<button type="button" class="tile" data-i="${i}" data-g="${s.g}" aria-label="Ver ${s.n} con sonido"><div class="vid">${loop(s.f)}<span class="num">${String(i+1).padStart(2,"0")} · ${s.d}</span><span class="play" aria-hidden="true"></span></div><div class="info"><h3>${s.n}</h3><span class="ty">${s.t}</span></div><div class="roles">${s.r||"Edición · Motion · Color · Sonido"}</div></button>`).join("");
 
 const F=[["todos","Todos"],["animacion","Animación 2D"],["viajes","Viajes"],["comida","Comida y bebida"],["belleza","Belleza, barbería y gimnasio"]];
 const fl=document.getElementById("filters");
@@ -446,10 +447,11 @@ fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
 const lb=document.getElementById("lb"),v=document.getElementById("lbv");let cur=0;
 function open(i){cur=(i+S.length)%S.length;const s=S[cur];
  v.pause();v.poster=foto(s.f);v.src=`../videos/${w(s.f)}.mp4`;
- document.getElementById("lbn").textContent=`0${cur+1} / 0${S.length}`;
+ document.getElementById("lbn").textContent=`${String(cur+1).padStart(2,"0")} / ${String(S.length).padStart(2,"0")}`;
  document.getElementById("lbt").textContent=s.n;
  document.getElementById("lbty").textContent=`${s.t} · ${s.d}`;
  document.getElementById("lbd").textContent=s.x;
+ document.getElementById("lbm").textContent=s.m||"Muestra, marca inventada";
  document.getElementById("lbf").textContent=`Vertical 9:16 · ${s.d}`;
  if(!lb.open)lb.showModal();v.play().catch(()=>{});}
 work.addEventListener("click",e=>{const t=e.target.closest(".tile");if(t)open(+t.dataset.i)});
